@@ -137,3 +137,13 @@ Information should be checked against the relevant official sources before makin
 **Built through research, practical experience and responsible AI-assisted development.**
 
 Website: https://www.saudizle.com
+
+## Project in Action
+
+### Saudi Property Purchase Cost & Mortgage Calculator
+
+An interactive tool developed for Saudi residents exploring property purchases. It provides an indicative breakdown of upfront purchase costs, fees, financing and estimated monthly instalments.
+
+![Saudizle Property Purchase Cost and Mortgage Calculator](docs/screenshots/property-calculator-example.webp)
+
+*Illustrative calculations only. Actual costs and financing terms depend on the transaction and lender.*
