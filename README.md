@@ -1,4 +1,4 @@
-# Saudizle – AI-Assisted Development
+# Saudizle - AI-Assisted Development
 
 ### Building practical digital resources for the Saudi expatriate community
 
